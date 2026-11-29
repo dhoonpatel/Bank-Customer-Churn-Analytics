@@ -137,7 +137,7 @@ hr {
 
 @st.cache_data
 def load_data():
-    data = pd.read_csv(""BankChurn.csv"")
+    data = pd.read_csv("BankChurn.csv")
 
     required_columns = [
         "CustomerId", "Geography", "Gender", "Age",
